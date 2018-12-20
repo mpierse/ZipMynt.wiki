@@ -55,16 +55,8 @@ Here you will find our current workflow notes:
                     - 
         - Seth - Budgeting
             - Sketch out Budgeting home page 
-            - Main Budget page (after selected a specific budget, it takes the user to another page for details
-                - Transaction breakdown
-                - Goals
-            - Modules needed
-                - ???
+            - Budgeting design WIP
         - Yesoda - Billing
             - Sketch out Billing home page
-            - Main BillItem page 
-                - Bill breakdown
-                - Payment history
-                - Upcoming bills
-                - Reach: Display trends on payment schedule?
+            - Billing design WIP
 
