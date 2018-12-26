@@ -1,5 +1,5 @@
 # Current Status
-Last Updated - 12/21/18
+Last Updated - 12/26/18
 
 **Working**
 * Updating the homepage URL and redirects to a User's landing page.
