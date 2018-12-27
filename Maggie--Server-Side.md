@@ -1,5 +1,5 @@
 ### Current Status
-Last updated: 12/26/18
+Last updated: 12/27/18
 
 ## Working
 **Security**
@@ -9,4 +9,4 @@ Last updated: 12/26/18
 * Writing out method signatures in BudgetResource and starting logic.
 
 ## Blockers
-* The "findByUserIsCurrentUser" query was not auto generated. I wrote it based on the "Getting started with Jhipster" video and it did not work. Will continue to work on this issue
+* The "findByUserIsCurrentUser" method is created and the build runs, but still does not limit to the current user, the only queries I have gotten to work are static (i.e. accountId = 1)
