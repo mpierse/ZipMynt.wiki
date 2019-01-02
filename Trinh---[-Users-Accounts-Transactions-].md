@@ -1,14 +1,15 @@
 # Current Status
-Last Updated - 12/26/18
+Last Updated - 1/2/18
 
 **Working**
 * Updating the homepage URL and redirects to a User's landing page.
-* Implementing the Plaid Link Module for Angular
+* Creating custom components for each snapshot on the landing page.
 
 ## Blockers
-* Reusing the money-account module has proven to be difficult. 
-* Will be researching how to reuse/refactor these modules.
+* Using the json from the plaid module. placed on backburner to focus on the landing page.
 
 
 ## Completed
+* Login redirects to landing page
+* importing/exporting of specific modules
 * Some customization of HTML.
